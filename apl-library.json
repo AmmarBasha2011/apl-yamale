@@ -3,7 +3,7 @@
  "package": "yamale",
  "version": "1.0.0",
  "title": "مكتبة yamale للغة APL",
- "description": "مكتبة yamale للغة APL. كلمات عربية للغة APL تلف حزمة yamale.",
+ "description": "التحقّق من ملفات YAML بمخطّطات بأسماء عربية: القواعد والرسائل.",
  "entry": "yamale_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
