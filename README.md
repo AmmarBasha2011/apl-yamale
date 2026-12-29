@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة yamale للغة APL
 
 مكتبة yamale للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yamale`.
